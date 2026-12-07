@@ -1,0 +1,6 @@
+datos/dsms.zip
+datos/dsms/
+datos/nisar_urls_firmadas.json
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

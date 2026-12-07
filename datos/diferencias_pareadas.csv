@@ -1,0 +1,17 @@
+comparacion,criterio,media,ic_inf,ic_sup,excluye_cero
+VH_A - VV_A,H95,1.8456,-4.9409,8.7597,False
+VH_A - VV_A,pend_alto,0.0052,0.0019,0.0088,True
+HV_A - VH_A,H95,4.4335,-24.3263,83.9014,False
+HV_A - VH_A,pend_alto,-0.0107,-0.0169,-0.0045,True
+HH_A - VV_A,H95,8.0679,-22.3258,90.6665,False
+HH_A - VV_A,pend_alto,-0.0054,-0.0118,0.001,False
+HV_A - HH_A,H95,-1.7888,-35.9754,35.7379,False
+HV_A - HH_A,pend_alto,-0.0001,-0.0033,0.0028,False
+VH_D - VV_D,H95,0.1105,-0.3783,0.5866,False
+VH_D - VV_D,pend_alto,0.0112,0.0078,0.0153,True
+HV_D - VH_D,H95,33.9949,17.4953,64.717,True
+HV_D - VH_D,pend_alto,0.0238,0.0153,0.0325,True
+HH_D - VV_D,H95,29.7254,18.3924,53.3973,True
+HH_D - VV_D,pend_alto,0.0365,0.0275,0.0452,True
+HV_D - HH_D,H95,4.38,-8.7115,27.0506,False
+HV_D - HH_D,pend_alto,-0.0015,-0.0058,0.0023,False

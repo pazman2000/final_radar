@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+matplotlib
+xarray
+rioxarray
+netCDF4
+h5py
+fsspec
+aiohttp
+pystac-client
+planetary-computer
+earthaccess
+jupyter
