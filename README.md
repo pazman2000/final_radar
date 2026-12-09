@@ -32,3 +32,7 @@ Ejecutar los notebooks en orden (01, 02, 03). El notebook 01 descarga el DSM y e
 - Sentinel-1 RTC, Microsoft Planetary Computer (`sentinel-1-rtc`).
 - NISAR L2 GCOV, colección beta `NISAR_L2_GCOV_BETA_V1` (ASF / NASA Earthdata).
 - Smithsonian, Digital Surface Models Whole Island 2018–2023 (CC BY 4.0): https://smithsonian.figshare.com/articles/dataset/Digital_Surface_Models_Whole_Island_2018-2023/24021381/2
+
+## Uso de inteligencia artificial
+
+Se usaron asistentes de IA como apoyo en la programación y en la revisión de la redacción. El diseño del análisis, la interpretación de los resultados y las conclusiones son del autor.
